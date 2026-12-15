@@ -21,7 +21,7 @@
   "rule1": "Si estás por debajo del umbral de riesgo de pobreza de tu país, no das nada.",
   "rule2": "Si estás justo por encima, das un poco menos, para que nadie salga perdiendo.",
   "rule3": "Si tienes suficiente, das el 1 % de tus ingresos netos. Tú decides adónde va.",
-  "example": "¿Ganas 3.500 € al mes? <strong>Tu 1 % son 35 €.</strong>",
+  "example": "Ejemplo: el 1 % de 1.500 € netos al mes son <strong>15 €</strong>. Dónde está tu umbral: mira las <a href=\"#faq\">preguntas</a>.",
   "num_eyebrow": "Las cifras",
   "num_h2": "Poco para uno. Enorme para todos.",
   "stat1_v": "~600.000 M€",

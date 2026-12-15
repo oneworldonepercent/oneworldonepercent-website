@@ -21,7 +21,7 @@
   "rule1": "Jika kamu berada di bawah garis risiko kemiskinan di negaramu, kamu tidak memberi apa pun.",
   "rule2": "Jika kamu sedikit di atasnya, kamu memberi sedikit lebih kecil, agar tidak ada yang jadi lebih susah.",
   "rule3": "Jika kamu berkecukupan, kamu memberi 1% dari penghasilan bersihmu. Kamu yang memilih ke mana.",
-  "example": "Penghasilan €3.500 sebulan? <strong>1%-mu adalah €35.</strong>",
+  "example": "Contoh: 1% dari €1.500 bersih per bulan adalah <strong>€15</strong>. Di mana garismu: lihat <a href=\"#faq\">tanya jawab</a>.",
   "num_eyebrow": "Angka-angka",
   "num_h2": "Kecil bagi satu orang. Besar bagi semua.",
   "stat1_v": "~€600 miliar",

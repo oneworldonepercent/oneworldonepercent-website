@@ -21,7 +21,7 @@
   "rule1": "Si vous êtes sous le seuil de risque de pauvreté de votre pays, vous ne donnez rien.",
   "rule2": "Si vous êtes juste au-dessus, vous donnez un peu moins, pour que personne ne se retrouve plus mal loti.",
   "rule3": "Si vous avez assez, vous donnez 1 % de votre revenu net. Vous choisissez où il va.",
-  "example": "Vous gagnez 3 500 € par mois ? <strong>Votre 1 %, c’est 35 €.</strong>",
+  "example": "Exemple : 1 % de 1 500 € nets par mois, c’est <strong>15 €</strong>. Où se situe votre seuil : voir la <a href=\"#faq\">FAQ</a>.",
   "num_eyebrow": "Les chiffres",
   "num_h2": "Peu pour chacun. Énorme pour tous.",
   "stat1_v": "~600 Md€",

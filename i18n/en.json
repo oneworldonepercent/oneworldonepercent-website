@@ -21,7 +21,7 @@
   "rule1": "If you are below the poverty-risk line in your country, you give nothing.",
   "rule2": "If you are just above it, you give a little less, so no one ends up worse off.",
   "rule3": "If you have enough, you give 1% of your net income. You choose where it goes.",
-  "example": "Earn €3,500 a month? <strong>Your 1% is €35.</strong>",
+  "example": "Example: 1% of €1,500 net a month is <strong>€15</strong>. Where your line is: see the <a href=\"#faq\">FAQ</a>.",
   "num_eyebrow": "The numbers",
   "num_h2": "Small for one. Huge for all.",
   "stat1_v": "~€600 bn",

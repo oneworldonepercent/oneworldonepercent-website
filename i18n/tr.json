@@ -21,7 +21,7 @@
   "rule1": "Ülkendeki yoksulluk riski sınırının altındaysan, hiçbir şey vermezsin.",
   "rule2": "Sınırın biraz üstündeysen, biraz daha az verirsin, böylece kimsenin durumu kötüleşmez.",
   "rule3": "Yeterince varsa, net gelirinin %1’ini verirsin. Nereye gideceğini sen seçersin.",
-  "example": "Ayda 3.500 € mı kazanıyorsun? <strong>Senin %1’in 35 €.</strong>",
+  "example": "Örnek: ayda net 1.500 €’nun %1’i <strong>15 €</strong> eder. Senin sınırın nerede: <a href=\"#faq\">SSS</a>’ye bak.",
   "num_eyebrow": "Rakamlar",
   "num_h2": "Bir kişi için küçük. Herkes için dev.",
   "stat1_v": "~600 milyar €",

@@ -21,7 +21,7 @@
   "rule1": "Se sei sotto la soglia di rischio di povertà del tuo paese, non doni nulla.",
   "rule2": "Se sei appena sopra, doni un po’ meno, così nessuno finisce per stare peggio.",
   "rule3": "Se hai abbastanza, doni l’1% del tuo reddito netto. Scegli tu dove va.",
-  "example": "Guadagni 3.500 € al mese? <strong>Il tuo 1% è 35 €.</strong>",
+  "example": "Esempio: l’1% di 1.500 € netti al mese è <strong>15 €</strong>. Dove si trova la tua soglia: vedi le <a href=\"#faq\">FAQ</a>.",
   "num_eyebrow": "I numeri",
   "num_h2": "Poco per uno. Enorme per tutti.",
   "stat1_v": "~600 mld €",

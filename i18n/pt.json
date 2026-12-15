@@ -21,7 +21,7 @@
   "rule1": "Se você está abaixo da linha de risco de pobreza do seu país, não doa nada.",
   "rule2": "Se está logo acima dela, doa um pouco menos, para que ninguém fique em pior situação.",
   "rule3": "Se você tem o suficiente, doa 1% da sua renda líquida. Você escolhe para onde vai.",
-  "example": "Ganha 3.500 € por mês? <strong>Seu 1% é 35 €.</strong>",
+  "example": "Exemplo: 1% de 1.500 € líquidos por mês é <strong>15 €</strong>. Onde fica a sua linha: veja as <a href=\"#faq\">perguntas</a>.",
   "num_eyebrow": "Os números",
   "num_h2": "Pouco para um. Enorme para todos.",
   "stat1_v": "~600 bi €",

@@ -21,7 +21,7 @@
   "rule1": "Liegst du unter der Armutsgefährdungsschwelle deines Landes, gibst du nichts.",
   "rule2": "Liegst du knapp darüber, gibst du etwas weniger, damit niemand schlechter dasteht.",
   "rule3": "Hast du genug, gibst du 1 % deines Nettoeinkommens. Du entscheidest, wohin es geht.",
-  "example": "3.500 € netto im Monat? <strong>Dein 1 % sind 35 €.</strong>",
+  "example": "Beispiel: 1 % von 1.500 € netto im Monat sind <strong>15 €</strong>. Wo deine Schwelle liegt, steht in den <a href=\"#faq\">FAQ</a>.",
   "num_eyebrow": "Die Zahlen",
   "num_h2": "Klein für einen. Riesig für alle.",
   "stat1_v": "~600 Mrd. €",
