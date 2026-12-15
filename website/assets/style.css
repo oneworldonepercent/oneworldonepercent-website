@@ -107,3 +107,7 @@ footer a{color:#C9CFC9;margin-right:20px}
 .brand,footer strong{direction:ltr;unicode-bidi:isolate}
 .stat .v,.hero .big{unicode-bidi:isolate}
 @media (max-width:760px){.lang{margin-inline-start:0}.lang summary span{display:none}[dir=rtl] .btn-ghost{margin:12px 0 0}[dir=rtl] .hero-photo{background:linear-gradient(rgba(31,78,61,.88),rgba(31,78,61,.88)),url(img/hero-tomatoes.jpg) center/cover no-repeat}}
+/* hero buttons: consistent gap, also when they wrap */
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px 14px}
+.hero-actions .btn-ghost,[dir=rtl] .hero-actions .btn-ghost{margin:0}
+@media (max-width:760px){.hero-actions .btn-ghost,[dir=rtl] .hero-actions .btn-ghost{margin:0}}
