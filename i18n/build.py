@@ -9,10 +9,8 @@ Output (committed, served by Netlify from website/):
   website/index.html        English (main page)
   website/<lang>/index.html all other languages
 
-Browser-language detection: a tiny inline script on the English page sends
-first-time visitors (arriving from outside the site) to their language, if we
-have it. No cookies, no storage. Netlify's own Language= redirects were not
-used because they mis-handle browsers with several languages set.
+The site always opens in English (no browser-language redirect, Toni's
+decision 2026-12-15). Visitors pick their language in the switcher.
 
 Run:  python3 i18n/build.py
 """
@@ -87,7 +85,6 @@ def render(template, t, code, direction, oglocale, canonical_code):
         "@switcher": switcher(code),
         "@mailto": mail,
         "@whatsapp": wa,
-        "@detect": DETECT if code == "en" else "",
     }
 
     def sub(m):
@@ -103,16 +100,6 @@ def render(template, t, code, direction, oglocale, canonical_code):
 
     return re.sub(r"\{\{([@\w]+)\}\}", sub, template)
 
-
-DETECT = """<script>
-(function(){try{
-  var have=%s;
-  if(document.referrer.indexOf(location.host)>-1)return;
-  var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";
-  l=l.toLowerCase().split("-")[0];
-  if(l!=="en"&&have.indexOf(l)>-1)location.replace("/"+l+"/"+location.hash);
-}catch(e){}})();
-</script>""" % json.dumps([c for c, *_ in LANGS if c != "en"])
 
 ATTR_KEYS = {"meta_title", "meta_desc", "og_desc", "alt_rice", "alt_market"}
 
