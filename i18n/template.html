@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="{{@lang}}" dir="{{@dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE WORLD. ONE PERCENT. – {{meta_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<link rel="canonical" href="{{@canonical}}">
+{{@hreflang}}
+<meta property="og:title" content="ONE WORLD. ONE PERCENT.">
+<meta property="og:description" content="{{og_desc}}">
+<meta property="og:image" content="https://oneworldonepercent.org/assets/og-image.png">
+<meta property="og:url" content="{{@canonical}}">
+<meta property="og:locale" content="{{@oglocale}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+{{@detect}}
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="{{@home}}">ONE WORLD. ONE PERCENT.</a>
+  <div class="top-right">
+  <nav><a href="#idea">{{nav_how}}</a><a href="#numbers">{{nav_numbers}}</a><a href="#faq">{{nav_faq}}</a><a href="#join">{{nav_join}}</a></nav>
+  {{@switcher}}
+  </div>
+</div></header>
+
+<section class="hero hero-photo"><div class="wrap">
+  <div class="big" aria-hidden="true">1%</div>
+  <h1>{{hero_h1}}</h1>
+  <p class="lead">{{hero_lead}}</p>
+  <a class="btn btn-primary" href="#join">{{btn_give}}</a><a class="btn btn-ghost" href="#idea">{{nav_how}}</a>
+</div></section>
+
+<section id="problem"><div class="wrap split">
+  <div>
+    <div class="eyebrow">{{prob_eyebrow}}</div>
+    <h2>{{prob_h2}}</h2>
+    <p class="prose">{{prob_p}}</p>
+  </div>
+  <figure class="photo tall"><img src="/assets/img/rice-planting.jpg" alt="{{alt_rice}}" loading="lazy" width="900" height="1350"></figure>
+</div></section>
+
+<section id="idea" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">{{idea_eyebrow}}</div>
+  <h2>{{idea_h2}}</h2>
+  <div class="rules">
+    <div class="rule"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><div class="n">{{line1}}</div><p>{{rule1}}</p></div>
+    <div class="rule"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h4v-4h5v-4h5V7h4"/><path d="M3 19h18"/></svg></span><div class="n">{{line2}}</div><p>{{rule2}}</p></div>
+    <div class="rule"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.5A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.5C19 15.6 12 20 12 20z"/></svg></span><div class="n">{{line3}}</div><p>{{rule3}}</p></div>
+  </div>
+  <p class="example">{{example}}</p>
+</div></section>
+
+<section id="numbers" class="dark photo-bg"><div class="wrap">
+  <div class="eyebrow">{{num_eyebrow}}</div>
+  <h2>{{num_h2}}</h2>
+  <div class="stats">
+    <div class="stat"><span class="ico ico-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="7" rx="5" ry="2.5"/><path d="M4 7v4c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V7"/><path d="M10 15.5c.9 1.2 2.9 2 5 2 2.8 0 5-1.1 5-2.5v-4c0-1.4-2.2-2.5-5-2.5"/></svg></span><div class="v">{{stat1_v}}</div><p>{{stat1_p}}</p></div>
+    <div class="stat"><span class="ico ico-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></span><div class="v">{{stat2_v}}</div><p>{{stat2_p}}</p></div>
+    <div class="stat"><span class="ico ico-dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-1.5 1-2 1-3.5M13 7c0-1.5 1-2 1-3.5"/></svg></span><div class="v">{{stat3_v}}</div><p>{{stat3_p}}</p></div>
+  </div>
+  <p class="note">{{num_note}}</p>
+</div></section>
+
+<section id="principles"><div class="wrap split reverse">
+  <figure class="photo tall"><img src="/assets/img/market.jpg" alt="{{alt_market}}" loading="lazy" width="900" height="1350"></figure>
+  <div>
+  <div class="eyebrow">{{pr_eyebrow}}</div>
+  <h2>{{pr_h2}}</h2>
+  <ul class="principles one-col icons">
+    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h3l4 2h5a2 2 0 0 0 0-4h-4"/><path d="M7 14v6H4v-6"/><path d="M14 12l4.5-2.2a1.8 1.8 0 0 1 2 3L16 16"/><circle cx="15" cy="5" r="2.5"/></svg></span><span>{{pr1}}</span></li>
+    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span><span>{{pr2}}</span></li>
+    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span><span>{{pr3}}</span></li>
+    <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M4 20a6 6 0 0 1 10.5-4"/><path d="M15 18l2 2 4-4"/></svg></span><span>{{pr4}}</span></li>
+  </ul>
+  </div>
+</div></section>
+
+<section id="join" class="join" style="background:#fff"><div class="wrap">
+  <div class="eyebrow">{{join_eyebrow}}</div>
+  <h2>{{join_h2}}</h2>
+  <p class="prose">{{join_p}}</p>
+  <div class="actions"><a class="btn btn-green" href="{{@mailto}}">{{join_btn}}</a></div>
+  <p class="share">{{share_label}} <a href="https://www.instagram.com/oneworldonepercent/" rel="noopener" target="_blank">Instagram</a>·<a href="{{@whatsapp}}" rel="noopener" target="_blank">WhatsApp</a></p>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <div class="eyebrow">FAQ</div>
+  <h2>{{faq_h2}}</h2>
+  <details><summary>{{faq1_q}}</summary><p>{{faq1_a}}</p></details>
+  <details><summary>{{faq2_q}}</summary><p>{{faq2_a}}</p></details>
+  <details><summary>{{faq3_q}}</summary><p>{{faq3_a}}</p></details>
+  <details><summary>{{faq4_q}}</summary><p>{{faq4_a}}</p></details>
+  <details><summary>{{faq5_q}}</summary><p>{{faq5_a}}</p></details>
+  <details><summary>{{faq6_q}}</summary><p>{{faq6_a}}</p></details>
+  <details><summary>{{faq7_q}}</summary><p>{{faq7_a}}</p></details>
+  <details><summary>{{faq8_q}}</summary><p>{{faq8_a}}</p></details>
+  <details><summary>{{faq9_q}}</summary><p>{{faq9_a}}</p></details>
+  <details><summary>{{faq10_q}}</summary><p>{{faq10_a}}</p></details>
+</div></section>
+
+<section id="sources" class="sources" style="padding-top:0"><div class="wrap">
+  <div class="eyebrow">{{src_eyebrow}}</div>
+  <ol>
+    <li>{{src1}}</li>
+    <li>{{src2}}</li>
+    <li>{{src3}}</li>
+    <li>{{src4}}</li>
+    <li>{{src5}}</li>
+    <li>{{src6}} <a href="https://unsplash.com/photos/qgHGDbbSNm8" rel="noopener" target="_blank">Elaine Casap</a>, <a href="https://unsplash.com/photos/3u51-uLQICc" rel="noopener" target="_blank">Eduardo Prim</a>, <a href="https://unsplash.com/photos/KqChwT4elWg" rel="noopener" target="_blank">Egor Komarov</a>, <a href="https://unsplash.com/photos/Sya_pQnqx8Y" rel="noopener" target="_blank">Sateesh Reddy Patlolla</a>.</li>
+  </ol>
+  <p class="note" style="color:var(--muted);opacity:1">{{src_note}} <a href="mailto:oneworld.onepercent@gmail.com">oneworld.onepercent@gmail.com</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong style="color:#fff">ONE WORLD. ONE PERCENT.</strong><br>{{slogan}}</div>
+  <div><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><span>{{footer_ai}}</span></div>
+</div></footer>
+</body>
+</html>
