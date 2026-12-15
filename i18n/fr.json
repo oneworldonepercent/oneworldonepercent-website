@@ -76,5 +76,18 @@
   "src6": "Photos : Unsplash, libres d’utilisation sous la licence Unsplash. Par",
   "src_note": "Ceci est un modèle simplifié. Il ne prédit pas combien de personnes participeront. Vous avez trouvé une erreur ? Écrivez-nous :",
   "slogan": "Je donne 1 %.",
-  "footer_ai": "Textes rédigés et traduits avec l’IA. L’original anglais a été relu par un humain."
+  "footer_ai": "Textes rédigés et traduits avec l’IA. L’original anglais a été relu par un humain.",
+  "imp_eyebrow": "L’impact",
+  "imp_h2": "Un peu de beaucoup, c’est énorme.",
+  "imp_p": "15 € par mois, c’est peu pour une personne. Pour un million de personnes, cela fait 180 millions d’euros par an. Avec tous ceux qui le peuvent, c’est plus de dix fois ce qui manque, selon les experts, pour mettre fin à la faim.",
+  "c1_title": "Argent par an",
+  "c1_need": "Financement supplémentaire nécessaire chaque année pour mettre fin à la faim d’ici 2030",
+  "c1_need_v": "36–46 Md€",
+  "c1_pot": "Ce que rapporterait chaque année 1 % de tous ceux qui le peuvent",
+  "c1_pot_v": "~600 Md€",
+  "c1_note": "Besoin : Ceres2030 / ZEF (39–50 Md USD, convertis au taux de la BCE). Potentiel : notre modèle, en ne comptant que les revenus au-dessus du seuil de risque de pauvreté de chaque pays.",
+  "c2_title": "Qui devrait participer ?",
+  "c2_caption": "Sur 100 € gagnés dans le monde, les personnes qui en gagnent seulement 8 € suffiraient, sur le papier, à combler le manque.",
+  "c2_fill": "≈ 8 % : suffisant",
+  "c2_rest": "les 92 % restants"
 }

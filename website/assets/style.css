@@ -120,3 +120,27 @@ footer a{color:#C9CFC9;margin-right:20px}
 @media (prefers-reduced-motion:reduce){.hero-video{display:none}}
 /* numbers section: new background photo */
 .photo-bg{background:linear-gradient(rgba(31,78,61,.9),rgba(31,78,61,.9)),url(img/hero-tomatoes.jpg) center/cover no-repeat}
+/* impact charts (plain HTML/CSS, no external libraries) */
+.impact{background:var(--cream)}
+.charts{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:40px}
+.chart-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.chart-title{font-weight:800;font-size:17px;margin-bottom:22px}
+.bar-row{margin-bottom:26px}
+.bar-label{font-size:15px;color:#33413A;margin-bottom:8px}
+.bar-track{position:relative;display:flex;align-items:center;height:30px;background:#F2EEE5;border-radius:4px}
+.bar{display:block;height:100%}
+.bar.need{background:#B7791F;border-radius:4px 0 0 4px}
+.bar.need-range{background:repeating-linear-gradient(45deg,#B7791F 0 3px,#E9D3AE 3px 6px);border-radius:0 4px 4px 0}
+.bar.pot{background:var(--green);border-radius:4px}
+.bar-value{margin-inline-start:10px;font-size:20px;color:var(--ink);white-space:nowrap}
+.bar-value-below{display:block;margin-top:8px;font-size:20px;color:var(--ink)}
+[dir=rtl] .bar.need{border-radius:0 4px 4px 0}[dir=rtl] .bar.need-range{border-radius:4px 0 0 4px}
+.chart-note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.waffle{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:320px}
+.waffle i,.waffle-legend i{display:block;aspect-ratio:1;border-radius:4px;background:#E6E0D3}
+.waffle i.on,.waffle-legend i.on{background:var(--green)}
+.waffle-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:15px}
+.waffle-legend span{display:flex;align-items:center;gap:8px}
+.waffle-legend i{width:14px;height:14px}
+.chart-caption{font-size:16px;margin:16px 0 0;color:#33413A}
+@media (max-width:760px){.charts{grid-template-columns:1fr}}

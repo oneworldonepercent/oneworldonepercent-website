@@ -76,5 +76,18 @@
   "src6": "Fotos: Unsplash, de uso libre bajo la Licencia Unsplash. De",
   "src_note": "Este es un modelo simplificado. No predice cuántas personas participarán. ¿Has encontrado un error? Escríbenos:",
   "slogan": "Yo doy el 1 %.",
-  "footer_ai": "Textos redactados y traducidos con IA. El original en inglés lo revisó una persona."
+  "footer_ai": "Textos redactados y traducidos con IA. El original en inglés lo revisó una persona.",
+  "imp_eyebrow": "El impacto",
+  "imp_h2": "Poco de muchos es mucho.",
+  "imp_p": "15 € al mes es poco para una persona. De un millón de personas, son 180 millones de euros al año. De todos los que pueden, es más de diez veces lo que, según los expertos, falta para acabar con el hambre.",
+  "c1_title": "Dinero al año",
+  "c1_need": "Dinero adicional necesario cada año para acabar con el hambre en 2030",
+  "c1_need_v": "36.000–46.000 M€",
+  "c1_pot": "Lo que recaudaría cada año el 1 % de todos los que pueden",
+  "c1_pot_v": "~600.000 M€",
+  "c1_note": "Necesidad: Ceres2030 / ZEF (39.000–50.000 M USD, convertidos al tipo del BCE). Potencial: nuestro modelo, contando solo ingresos por encima del umbral de riesgo de pobreza de cada país.",
+  "c2_title": "¿Quién tendría que participar?",
+  "c2_caption": "De cada 100 € que se ganan en el mundo, las personas que ganan solo 8 € de ellos bastarían, sobre el papel, para cerrar la brecha.",
+  "c2_fill": "≈ 8 %: basta",
+  "c2_rest": "el otro 92 %"
 }

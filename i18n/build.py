@@ -101,7 +101,7 @@ def render(template, t, code, direction, oglocale, canonical_code):
     return re.sub(r"\{\{([@\w]+)\}\}", sub, template)
 
 
-ATTR_KEYS = {"meta_title", "meta_desc", "og_desc", "alt_rice", "alt_market"}
+ATTR_KEYS = {"meta_title", "meta_desc", "og_desc", "alt_rice", "alt_market", "c1_title", "c2_title", "c2_caption", "c1_need", "c1_need_v", "c1_pot", "c1_pot_v"}
 
 
 def main():

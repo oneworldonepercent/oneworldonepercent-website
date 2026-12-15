@@ -76,5 +76,18 @@
   "src6": "Fotoğraflar: Unsplash, Unsplash Lisansı kapsamında ücretsiz kullanılabilir. Fotoğrafçılar:",
   "src_note": "Bu basitleştirilmiş bir modeldir. Kaç kişinin katılacağını öngörmez. Bir hata mı buldun? Bize yaz:",
   "slogan": "Ben %1 veriyorum.",
-  "footer_ai": "Metinler yapay zekâ ile yazıldı ve çevrildi. İngilizce asıl metin bir insan tarafından kontrol edildi."
+  "footer_ai": "Metinler yapay zekâ ile yazıldı ve çevrildi. İngilizce asıl metin bir insan tarafından kontrol edildi.",
+  "imp_eyebrow": "Etki",
+  "imp_h2": "Çok kişiden biraz, çok demektir.",
+  "imp_p": "Ayda 15 € bir kişi için az. Bir milyon kişiden yılda 180 milyon € eder. İmkânı olan herkesten ise uzmanlara göre açlığı bitirmek için eksik olan paranın on katından fazlası.",
+  "c1_title": "Yıllık para",
+  "c1_need": "2030’a kadar açlığı bitirmek için her yıl gereken ek kaynak",
+  "c1_need_v": "36–46 milyar €",
+  "c1_pot": "İmkânı olan herkesin %1’i her yıl ne toplar",
+  "c1_pot_v": "~600 milyar €",
+  "c1_note": "İhtiyaç: Ceres2030 / ZEF (39–50 milyar USD, ECB kuruyla çevrildi). Potansiyel: modelimiz, yalnızca her ülkenin yoksulluk riski sınırının üstündeki gelirler sayıldı.",
+  "c2_title": "Kimin katılması gerekir?",
+  "c2_caption": "Dünyada kazanılan her 100 €’nun yalnızca 8 €’sunu kazanan insanlar, kâğıt üzerinde açığı kapatmaya yeterdi.",
+  "c2_fill": "≈ %8: yeterli",
+  "c2_rest": "geri kalan %92"
 }

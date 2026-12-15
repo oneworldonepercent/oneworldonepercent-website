@@ -76,5 +76,18 @@
   "src6": "Photos: Unsplash, free to use under the Unsplash License. By",
   "src_note": "This is a simplified model. It does not predict how many people will take part. Found a mistake? Tell us:",
   "slogan": "I give 1%.",
-  "footer_ai": "Texts drafted with AI, reviewed by a human."
+  "footer_ai": "Texts drafted with AI, reviewed by a human.",
+  "imp_eyebrow": "The impact",
+  "imp_h2": "A little from many is a lot.",
+  "imp_p": "€15 a month is small for one person. From one million people, it is €180 million a year. From everyone who can, it is more than ten times what experts say is missing to end hunger.",
+  "c1_title": "Money per year",
+  "c1_need": "Extra money needed each year to end hunger by 2030",
+  "c1_need_v": "€36–46 bn",
+  "c1_pot": "What 1% from everyone who can would raise each year",
+  "c1_pot_v": "~€600 bn",
+  "c1_note": "Need: Ceres2030 / ZEF (USD 39–50 bn, converted at the ECB rate). Potential: our model, counting only incomes above each country’s poverty-risk line.",
+  "c2_title": "Who needs to take part?",
+  "c2_caption": "Out of every €100 earned in the world, the people earning just €8 of it would be enough to close the gap, on paper.",
+  "c2_fill": "≈ 8%: enough",
+  "c2_rest": "the other 92%"
 }
