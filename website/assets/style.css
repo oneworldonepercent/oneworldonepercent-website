@@ -121,3 +121,19 @@ footer a{color:#C9CFC9;margin-right:20px}
 /* numbers section: new background photo */
 .photo-bg{background:linear-gradient(rgba(31,78,61,.9),rgba(31,78,61,.9)),url(img/hero-tomatoes.jpg) center/cover no-repeat}
 .stats.stats-2{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:72px}@media (max-width:760px){.stats.stats-2{grid-template-columns:1fr}}
+/* alternative palette: orange + cream (used next to the green look, not instead of it)
+   --orange: surfaces and large type only; --orange-deep: small orange text on light cream (AA 4.75:1);
+   --brown: body text on light cream only, never a surface */
+:root{--orange:#E8542A;--orange-deep:#C8401A;--cream-2:#FDF9EE;--brown:#4A1A0C}
+.warm-light{background:var(--cream-2);color:var(--brown)}
+.warm-light .eyebrow,.warm-light .rule .n{color:var(--orange-deep)}
+.warm-light h2{color:var(--orange)}
+.warm-light .rule{border-color:#F3DDD1}
+.warm-light .ico{background:#FCE6DC;color:var(--orange-deep)}
+.warm-light .example strong{color:var(--orange-deep)}
+.warm{background:var(--orange);color:var(--cream-2)}
+.warm .eyebrow{color:var(--cream-2);opacity:.9}
+.warm h2{color:var(--cream-2)}
+.warm .prose{font-size:20px;font-weight:600}
+.warm .share{color:var(--cream-2);font-weight:700;font-size:16px}
+.btn-cream{background:var(--cream-2);color:var(--orange-deep)}
